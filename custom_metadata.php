@@ -48,6 +48,10 @@ if ( ! defined( 'CUSTOM_METADATA_MANAGER_DEBUG' ) ) {
 	define( 'CUSTOM_METADATA_MANAGER_DEBUG', false );
 }
 
+if ( ! defined( 'CUSTOM_METADATA_MANAGER_URL' ) ) {
+	define( 'CUSTOM_METADATA_MANAGER_URL', apply_filters( 'custom_metadata_manager_url', trailingslashit( plugins_url( '', __FILE__ ) ) ) );
+}
+
 if ( CUSTOM_METADATA_MANAGER_DEBUG ) {
 	require_once 'custom_metadata_examples.php';
 }
